@@ -1,0 +1,14 @@
+2026-02-17 00:14:19 [INFO] === New session ===
+2026-02-17 00:14:26 [INFO] User: привет!
+2026-02-17 00:14:29 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-02-17 00:15:08 [INFO] === New session ===
+2026-02-17 00:15:14 [INFO] User: привет
+2026-02-17 00:15:29 [INFO] Retrying request to /chat/completions in 0.450202 seconds
+2026-02-17 00:15:45 [INFO] Retrying request to /chat/completions in 0.814942 seconds
+2026-02-17 00:16:00 [ERROR] [error] Request timed out.
+2026-02-17 00:21:13 [INFO] User: привет
+2026-02-17 00:21:28 [INFO] Retrying request to /chat/completions in 0.459706 seconds
+2026-02-17 00:21:34 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-02-17 00:21:34 [INFO] Bot: Здравствуйте! Рад приветствовать вас. Чем я могу помочь сегодня? Если у вас есть вопросы или задачи, с удовольствием постараюсь помочь!
+2026-02-17 00:21:59 [INFO] User: стоп
+2026-02-17 00:21:59 [INFO] Пользователь завершил сессию. Сессия окончена.
