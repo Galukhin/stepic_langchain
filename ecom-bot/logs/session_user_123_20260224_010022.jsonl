@@ -1,0 +1,17 @@
+{"type": "session_start", "ts": "2026-02-23T22:00:22.543246+00:00", "session_id": "user_123", "model_name": "gpt-4.1-nano"}
+{"type": "message", "ts": "2026-02-23T22:00:32.770185+00:00", "role": "user", "content": "привет"}
+{"type": "message", "ts": "2026-02-23T22:00:37.051788+00:00", "role": "assistant", "content": "Здравствуйте! Чем могу помочь?", "usage": {"prompt_tokens": 248, "completion_tokens": 6, "total_tokens": 254}, "meta": {}}
+{"type": "message", "ts": "2026-02-23T22:00:43.651683+00:00", "role": "user", "content": "/order 98345072"}
+{"type": "message", "ts": "2026-02-23T22:00:43.657472+00:00", "role": "assistant", "content": "Извините, я не могу найти заказ с таким номером. Проверьте и попробуйте еще раз", "usage": {"prompt_tokens": 0, "completion_tokens": 0, "total_tokens": 0}, "meta": {}}
+{"type": "message", "ts": "2026-02-23T22:00:54.933181+00:00", "role": "user", "content": "/order 12345"}
+{"type": "message", "ts": "2026-02-23T22:00:54.938606+00:00", "role": "assistant", "content": "status: in_transit\neta_days: 2\ncarrier: ShoplyExpress", "usage": {"prompt_tokens": 0, "completion_tokens": 0, "total_tokens": 0}, "meta": {}}
+{"type": "message", "ts": "2026-02-23T22:01:09.140822+00:00", "role": "user", "content": "что означает эта запись?"}
+{"type": "message", "ts": "2026-02-23T22:01:10.647969+00:00", "role": "assistant", "content": "Это означает, что ваш заказ находится в пути и будет доставлен примерно через 2 дня. Транспортная компания — ShoplyExpress.", "usage": {"prompt_tokens": 332, "completion_tokens": 28, "total_tokens": 360}, "meta": {}}
+{"type": "message", "ts": "2026-02-23T22:01:30.396098+00:00", "role": "user", "content": "я могу отказаться от этого заказа?"}
+{"type": "message", "ts": "2026-02-23T22:01:32.744996+00:00", "role": "assistant", "content": "Вы можете оформить возврат в течение 14 дней, если товар не был в использовании. Сохраните чек и упаковку.", "usage": {"prompt_tokens": 375, "completion_tokens": 26, "total_tokens": 401}, "meta": {}}
+{"type": "message", "ts": "2026-02-23T22:02:02.562412+00:00", "role": "user", "content": "мне нужно дожидаться, чтобы товар пришел?"}
+{"type": "message", "ts": "2026-02-23T22:02:04.075257+00:00", "role": "assistant", "content": "Да, обычно доставка занимает 2–5 рабочих дней. Если хотите, я могу помочь узнать точную дату доставки.", "usage": {"prompt_tokens": 422, "completion_tokens": 24, "total_tokens": 446}, "meta": {}}
+{"type": "message", "ts": "2026-02-23T22:02:27.250017+00:00", "role": "user", "content": "сколько у вас точек доставки?"}
+{"type": "message", "ts": "2026-02-23T22:02:28.755312+00:00", "role": "assistant", "content": "Я не знаю ответа на этот вопрос. Пожалуйста, уточните информацию на сайте или в вашем личном кабинете.", "usage": {"prompt_tokens": 462, "completion_tokens": 25, "total_tokens": 487}, "meta": {}}
+{"type": "message", "ts": "2026-02-23T22:02:35.418932+00:00", "role": "user", "content": "стоп"}
+{"type": "session_end", "ts": "2026-02-23T22:02:35.419582+00:00", "reason": "user_exit", "usage_total": {"prompt_tokens": 1839, "completion_tokens": 109, "total_tokens": 1948}}
